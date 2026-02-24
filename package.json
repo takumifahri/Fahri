@@ -13,7 +13,7 @@
     "@react-email/components": "^0.0.13",
     "bootstrap": "^5.3.3",
     "dotenv": "^16.4.7",
-    "next": "15.1.2",
+    "next": "15.1.11",
     "portofolio": "file:",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
